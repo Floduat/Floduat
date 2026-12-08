@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="606.204338539116" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="606.204338539116" y="0" width="279.49066396495783" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="885.6950025040737" y="0" width="21.899613526049144" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="907.5946160301229" y="0" width="12.405383969877093" height="8" fill="#844FBA"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="604.6715174847759" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="604.6715174847759" y="0" width="281.11022709468045" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="885.7817445794564" y="0" width="21.844239147212573" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="907.625983726669" y="0" width="12.374016273331032" height="8" fill="#844FBA"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -36,7 +36,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>65.89%</div>
+                                <div>65.73%</div>
                             </small>
                         </div>
                     </section>
@@ -49,7 +49,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>30.38%</div>
+                                <div>30.56%</div>
                             </small>
                         </div>
                     </section>
@@ -62,7 +62,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>2.38%</div>
+                                <div>2.37%</div>
                             </small>
                         </div>
                     </section>
